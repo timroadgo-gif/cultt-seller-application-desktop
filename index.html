@@ -2,14 +2,19 @@
 <html lang="ru">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
     <meta name="theme-color" content="#ffffff" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="Заявка CULTT" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <link rel="apple-touch-icon" href="./assets/seller-application/icons/apple-touch-icon.png" />
     <link rel="icon" href="./assets/seller-application/icons/favicon-32.png" />
     <title>THE CULTT — Продайте лот</title>
-    <script type="module" crossorigin src="/cultt-seller-application-desktop/assets/index-D6oBru0f.js"></script>
-    <link rel="stylesheet" crossorigin href="/cultt-seller-application-desktop/assets/index-BiGTgq-S.css">
+    <script type="module" crossorigin src="/cultt-seller-application-desktop/assets/index-vDuBrKg3.js"></script>
     <meta name="robots" content="noindex, nofollow" />
-    <meta name="app-build" content="96ec39cb3ea7" />
+    <meta name="app-build" content="ead28f7a0450" />
     <script>(()=>{const m=document.querySelector('meta[name="app-build"]');if(!m||!window.fetch)return;const cur=m.content;const url=new URL('version.json',document.baseURI);const check=()=>fetch(url+'?t='+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.json():null).then(v=>{if(!v||!v.build||v.build===cur)return;const k='app-build-reload:'+v.build;try{if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,'1')}catch(e){}const u=new URL(location.href);u.searchParams.set('v',v.build);location.replace(u.href)}).catch(()=>{});check();document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible')check()});addEventListener('pageshow',e=>{if(e.persisted)check()})})();</script>
   </head>
   <body>
